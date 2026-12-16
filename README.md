@@ -3,7 +3,7 @@
 A small macOS menu bar app that records and shows fan speeds, CPU and GPU
 temperature, system power draw and memory use, with history views of 1 day,
 1 month and 1 year. Read-only, local-only: no root, no network, no telemetry,
-no fan control. Implemented from `Temperature & Fan App Specification.md`
+no fan control. Implemented from an internal design specification
 (version 1.0).
 
 ## OS requirements
