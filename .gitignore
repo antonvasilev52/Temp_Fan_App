@@ -1,0 +1,14 @@
+# Zig build artifacts
+.zig-cache/
+zig-out/
+
+# Swift Package Manager build artifacts
+app/.build/
+.build/
+
+# Built app bundle
+dist/
+
+# macOS / IDE
+.DS_Store
+.idea/

@@ -1,0 +1,18 @@
+.{
+    .name = .thermo_monitor,
+    .version = "1.0.0",
+    // Generated once for this package; do not change it when bumping versions.
+    .fingerprint = 0x378bdaa4e65fe7d3,
+    // The toolchain this project is built and verified with. Zig 0.17 parses
+    // this for the root package but does not enforce it, so build.zig also
+    // checks the running compiler against the same version.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "core",
+        "probe",
+        "app",
+    },
+}

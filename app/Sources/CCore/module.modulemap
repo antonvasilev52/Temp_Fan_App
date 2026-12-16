@@ -1,0 +1,6 @@
+// Imports the Zig core's C ABI (spec section 8) into Swift.
+// The header itself is kept in sync with core/include/core.h by the Makefile.
+module CCore {
+    header "include/core.h"
+    export *
+}
